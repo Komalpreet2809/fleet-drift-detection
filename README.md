@@ -141,7 +141,7 @@ python -m pytest tests -v -m "not slow"  # skip the 2-minute "Nagios heals by it
   manual and automatic fixes work, SOFT states are ignored, Nagios needs a login,
   and `terraform plan` shows no infrastructure drift.
 
-## Repository layout
+### Repository layout
 
 ```
 terraform/                  Infrastructure as Code
